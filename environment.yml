@@ -1,0 +1,21 @@
+name: sc-multiomics
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python>=3.10
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - igraph
+  - leidenalg
+  - pip:
+      - scanpy
+      - squidpy
+      - scvi-tools
+      - tqdm

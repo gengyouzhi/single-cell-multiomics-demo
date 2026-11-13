@@ -1,0 +1,32 @@
+# ── Python ──
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ── R ──
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# ── Downloaded raw data + tool caches (kept out of git; fetch via data/README.md) ──
+data/raw/
+data/external/
+data/visium_10x/
+data/**/*.h5
+data/**/*.h5ad
+data/**/*.tar.gz
+data/**/*.mtx*
+
+# ── Build logs / caches ──
+install.log
+
+# ── Large intermediates (figures are committed for preview) ──
+results/*.h5ad
+results/*.h5
+
+# ── OS / editor ──
+.DS_Store
+Thumbs.db
+*.swp
